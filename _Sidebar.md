@@ -1,4 +1,4 @@
-# IssuTraker Group 23
+### IssueTraker Group 23
 
 <details>
   <summary>Rules</summary>
