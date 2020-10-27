@@ -23,7 +23,7 @@
   <summary>회의록</summary>
   <ul>
     <li><a href="https://github.com/boostcamp-2020/IssueTracker-23/wiki/%ED%9A%8C%EC%9D%98">회의</a></li>
-    <li>데일리 스크럼</li>
+    <li><a href="https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼</a></li>
   </ul>
 </details>
 
