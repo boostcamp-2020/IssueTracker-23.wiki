@@ -10,7 +10,7 @@
 ## Rules
 
 - [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Ground-Rules)
-- Coding Convention
+- [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Coding-Convention)
 - Branch Strategy
 - Commit Convention
 
