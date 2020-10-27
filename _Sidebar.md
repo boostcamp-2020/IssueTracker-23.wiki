@@ -23,7 +23,7 @@
   <summary>계획</summary>
   <ul>
     <li><a href="https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D">주간 계획</a></li>
-    <li>개인 목표</li>
+    <li><a href="https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EA%B0%9C%EC%9D%B8-%EB%AA%A9%ED%91%9C">개인 목표</a></li>
   </ul>
 </details>
 
