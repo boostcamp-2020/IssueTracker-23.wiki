@@ -16,7 +16,7 @@
 
 ## Development Docs
 
-- ERD & Table Schema
+- Database
 - API 명세서
 - UI
 
