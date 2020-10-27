@@ -22,7 +22,7 @@
 
 ## 계획
 
-- 주간 계획
+- [주간 계획](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 - 개인 목표
 
 ## 회의록
