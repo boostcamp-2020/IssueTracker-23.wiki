@@ -20,6 +20,14 @@
 </details>
 
 <details>
+  <summary>계획</summary>
+  <ul>
+    <li>주간 계획</li>
+    <li>개인 목표</li>
+  </ul>
+</details>
+
+<details>
   <summary>회의록</summary>
   <ul>
     <li><a href="https://github.com/boostcamp-2020/IssueTracker-23/wiki/%ED%9A%8C%EC%9D%98">회의</a></li>
