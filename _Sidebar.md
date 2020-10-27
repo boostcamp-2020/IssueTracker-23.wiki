@@ -1,5 +1,3 @@
-### IssueTraker Group 23
-
 ### Rules
 
 - [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Ground-Rules)
