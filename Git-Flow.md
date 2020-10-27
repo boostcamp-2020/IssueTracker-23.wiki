@@ -41,4 +41,5 @@ GitHub remote 저장소가 이미 생성되었다는 가정에서 진행한다.
 6. Pull Request를 보내 리뷰를 진행한 후에 develop 브랜치를 main 브랜치로 merge한다.
   ![image](https://user-images.githubusercontent.com/47937211/97318416-33a92a80-18af-11eb-8ba5-4dad4ecc0fe7.png)
 
-
+## 출처
+- https://duzi077.tistory.com/270
