@@ -13,7 +13,7 @@
 <details>
   <summary>Development Docs</summary>
   <ul>
-    <li>ERD & Table Schema</li>
+    <li>Database</li>
     <li>API 명세서</li>
     <li>UI</li>
   </ul>
