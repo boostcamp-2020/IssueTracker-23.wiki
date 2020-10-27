@@ -12,7 +12,7 @@
 - [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Ground-Rules)
 - [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Coding-Convention)
 - [Branch Strategy](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Branch-Strategy)
-- Commit Convention
+- [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Commit-Convention)
 
 ## Development Docs
 
