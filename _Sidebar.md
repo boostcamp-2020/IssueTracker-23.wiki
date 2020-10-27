@@ -6,7 +6,7 @@
     <li><a href="https://github.com/boostcamp-2020/IssueTracker-23/wiki/Ground-Rules">Ground Rules</a></li>
     <li><a href="https://github.com/boostcamp-2020/IssueTracker-23/wiki/Coding-Convention">Coding Convention</a></li>
     <li><a href="https://github.com/boostcamp-2020/IssueTracker-23/wiki/Branch-Strategy">Branch Strategy</a></li>
-    <li>Commit Convention</li>
+    <li><a href="https://github.com/boostcamp-2020/IssueTracker-23/wiki/Commit-Convention">Commit Convention</a></li>
   </ul>
 </details>
 
