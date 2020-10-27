@@ -1,4 +1,4 @@
-# IssueTracker-23 wiki
+# IssueTracker Group 23 wiki
 
 ## 참여자
 
