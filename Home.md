@@ -27,6 +27,6 @@
 
 ## 회의록
 
-* 회의
+* [회의](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%ED%9A%8C%EC%9D%98)
 * 데일리 스크럼
 
