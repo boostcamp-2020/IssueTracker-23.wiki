@@ -9,7 +9,7 @@
 
 ## Rules
 
-- Ground Rules
+- [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Ground-Rules)
 - Coding Convention
 - Branch Strategy
 - Commit Convention
