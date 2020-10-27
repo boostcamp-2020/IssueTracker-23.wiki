@@ -3,7 +3,7 @@
 <details>
   <summary>Rules</summary>
   <ul>
-    <li>Ground Rules</li>
+    <li><a href="https://github.com/boostcamp-2020/IssueTracker-23/wiki/Ground-Rules">Ground Rules</a></li>
     <li>Coding Convention</li>
     <li>Branch Strategy</li>
     <li>Commit Convention</li>
