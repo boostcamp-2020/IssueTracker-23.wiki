@@ -8,7 +8,7 @@
 ### Development Docs
 
 - [요구사항 분석](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)
-- [DataBase]()
+- [DataBase](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Database)
 - [API 명세서]()
 - [UI]()
 
