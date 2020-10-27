@@ -66,5 +66,6 @@ User별로 여러 Repository를 갖고 있고, 해당 Repository별로 다른 Is
     - name
     - description
 
-![Copy of IssueTracker-erd_v2](https://user-images.githubusercontent.com/47937211/97312021-60a60f00-18a8-11eb-9ee3-0626d6f6ec14.png)
+![image](https://user-images.githubusercontent.com/47937211/97321491-45400180-18b2-11eb-9c87-cfd02a305642.png)
+
 
