@@ -53,6 +53,10 @@
 
 # Table Schema
 
+![issue tracker table schema](https://user-images.githubusercontent.com/47937211/97379500-4e5bbd80-1908-11eb-975c-8b12b570016e.png)
+
+Repository까지 고려해서 Table 변환
+
 # 추가 고려 사항
 
 User별로 여러 Repository를 갖고 있고, 해당 Repository별로 다른 Issue들이 있는 것까지 고려할지?
