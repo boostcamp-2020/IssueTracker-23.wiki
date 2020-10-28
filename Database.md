@@ -53,9 +53,9 @@
 
 # Table Schema
 
-![issue tracker table schema](https://user-images.githubusercontent.com/47937211/97379500-4e5bbd80-1908-11eb-975c-8b12b570016e.png)
+![issue tracker table schema](https://user-images.githubusercontent.com/50394490/97421347-be416680-194f-11eb-89f2-b5ee6b1a7436.png)
 
-Repository까지 고려해서 Table 변환
+Repository까지 고려해서 Table 변환 (수정: 20.10.28 19:00)
 
 # 추가 고려 사항
 
