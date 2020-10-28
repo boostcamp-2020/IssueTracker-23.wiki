@@ -7,6 +7,9 @@
 - J179 전병재
 - J182 전은채
 
+## 프로젝트 기간 시간표
+![image](https://user-images.githubusercontent.com/50394490/97380107-af37c580-1909-11eb-81e7-a215814abec0.png)
+
 ## Rules
 
 - [국룰](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EA%B5%AD%EB%A3%B0)
