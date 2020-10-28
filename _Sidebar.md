@@ -6,7 +6,7 @@
 - [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Commit-Convention)
 
 ### Development Docs
-
+- [API 명세](https://github.com/boostcamp-2020/IssueTracker-23/wiki/API-%EB%AA%85%EC%84%B8)
 - [요구사항 분석](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)
 - [DataBase](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Database)
 
