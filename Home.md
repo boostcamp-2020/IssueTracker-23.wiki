@@ -8,7 +8,7 @@ J003|J054|J179|J182
 
 ## Rules
 
-- [국룰](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EA%B5%AD%EB%A3%B0)
+- [국룰](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EA%B5%AD%EB%A3%B0) 🇰🇷 
 - [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Coding-Convention)
 - [Branch Strategy](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Branch-Strategy)
 - [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Commit-Convention)
