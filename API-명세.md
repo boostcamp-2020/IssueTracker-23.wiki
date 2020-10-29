@@ -1,14 +1,27 @@
 ## API 명세
 ### 목록
 - [user](#user-)
+  - LOGIN (OAUTH)
+- [issue](#issues)
+  - CREATE
+  - READ
+  - READ (DETAIL PAGE)
+  - UPDATE
+  - UPDATE (OPEN / CLOSE)
+- [label](#label-label)
   - CREATE
   - READ
   - UPDATE
   - DELETE
-- [issue](#issues)
-- [label](#label-label)
 - [milestones](#milestones-curling_stone)
+  - CREATE
+  - READ
+  - UPDATE
+  - DELETE
 - [comment](#comment-left_speech_bubble)
+  - CREATE
+  - UPDATE
+  - DELETE
 ### user 👫
 <!-- - 회원가입
     - method : POST
@@ -29,16 +42,16 @@
         }
         ```
     - response
-    ```
-    {
-        "code" : 200,
-        "message" : "Success",
-        "data" : {
-            "id" : id
-        }        
+        ```
+        {
+            "code" : 200,
+            "message" : "Success",
+            "data" : {
+                "id" : id
+            }        
         
-    }
-    ```
+        }
+        ```
 
 ### issues🗨
 - CREATE
