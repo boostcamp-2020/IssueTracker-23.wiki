@@ -28,17 +28,15 @@
     - url : /api/user/register
     - request
     - response -->
-- 로그인(OAuth)
+- 로그인(OAuth) (작성중..)
     - method : GET
     - url : /api/user/login (redirect url)
     - request
-        - body
+        - query
         ```
         {
-            req.query.code -> api post authentication server
-            response.data.access_token (json)
-            github user api get -> userdata{id, name, image ..}
-            
+            "code": authorizationCode
+            ...
         }
         ```
     - response
@@ -47,7 +45,7 @@
             "code" : 200,
             "message" : "Success",
             "data" : {
-                "id" : id
+                //
             }        
         
         }
