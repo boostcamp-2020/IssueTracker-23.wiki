@@ -1,13 +1,13 @@
 ## API 명세
 ### 목록
 - [user](#user-)
-  - LOGIN (OAUTH)
+  - Login (OAUTH)
 - [issue](#issues)
   - CREATE
-  - READ
-  - READ (DETAIL PAGE)
-  - UPDATE
-  - UPDATE (OPEN / CLOSE)
+  - READ (Issue list)
+  - READ (Detail page)
+  - UPDATE (Edit issue)
+  - UPDATE (Open / Close)
 - [label](#label-label)
   - CREATE
   - READ
