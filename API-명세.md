@@ -37,7 +37,7 @@
             ...
        
     - response
-        ```JSON
+        ```
         {
             "code" : 200,
             "message" : "Success",
@@ -65,7 +65,7 @@
         }
         ```
     - response
-        ```JSON
+        ```
         {
             "code" : 200,
             "message" : "Success",
