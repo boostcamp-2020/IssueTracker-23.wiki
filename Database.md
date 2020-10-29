@@ -48,8 +48,9 @@
     - due_date
     - description
     - close_date
+![erd-whiteboard-photo](https://user-images.githubusercontent.com/50394490/97594061-a21ff100-1a45-11eb-83bc-87362c3433f1.png)
 
-![Copy of IssueTracker-erd](https://user-images.githubusercontent.com/47937211/97310108-36535200-18a6-11eb-9780-f9df815817d9.png)
+![IssueTracker-erd](https://user-images.githubusercontent.com/47937211/97310108-36535200-18a6-11eb-9780-f9df815817d9.png)
 
 # 추가 고려 사항
 
@@ -64,7 +65,7 @@ User별로 여러 Repository를 갖고 있고, 해당 Repository별로 다른 Is
     - name
     - description
 
-![image](https://user-images.githubusercontent.com/47937211/97321491-45400180-18b2-11eb-9c87-cfd02a305642.png)
+![IssueTracker-erd-edited](https://user-images.githubusercontent.com/47937211/97321491-45400180-18b2-11eb-9c87-cfd02a305642.png)
 
 
 # Table Schema
