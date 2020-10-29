@@ -1,11 +1,10 @@
 # IssueTracker Group 23 wiki
 
 ## 참여자
-
-- J003 강동훈
-- J054 김진관
-- J179 전병재
-- J182 전은채
+J003|J054|J179|J182
+---|---|---|---
+강동훈|김진관|전병재|전은채
+|||
 
 ## 프로젝트 기간 시간표
 ![image](https://user-images.githubusercontent.com/50394490/97380107-af37c580-1909-11eb-81e7-a215814abec0.png)
