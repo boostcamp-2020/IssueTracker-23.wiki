@@ -1,8 +1,8 @@
 ## API 명세
 [user](#user-)
-[issue](#issue)
+[issue](#issues)
 [labe](#label-label)
-[milestone](#milestone-curling_stone)
+[milestone](#milestones-curling_stone)
 [comment](#comment-left_speech_bubble)
 ### user 👫
 <!-- - 회원가입
