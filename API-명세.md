@@ -33,14 +33,11 @@
     - url : /api/user/login (redirect url)
     - request
         - query
-        ```
-        {
-            "code": authorizationCode
+            - code: authorizationCode
             ...
-        }
-        ```
+       
     - response
-        ```
+        ```JSON
         {
             "code" : 200,
             "message" : "Success",
