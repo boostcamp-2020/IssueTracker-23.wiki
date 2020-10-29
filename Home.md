@@ -4,7 +4,7 @@
 J003|J054|J179|J182
 ---|---|---|---
 강동훈|김진관|전병재|전은채
-|||
+[ypd01018](https://github.com/ypd01018)|[kkole3897](https://github.com/kkole3897)|[ByeongjaeJeon](https://github.com/ByeongjaeJeon)|[eunchae-jeon](https://github.com/eunchae-jeon)
 
 ## 프로젝트 기간 시간표
 ![image](https://user-images.githubusercontent.com/50394490/97380107-af37c580-1909-11eb-81e7-a215814abec0.png)
