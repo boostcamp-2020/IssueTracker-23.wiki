@@ -6,6 +6,11 @@ J003|J054|J179|J182
 강동훈|김진관|전병재|전은채
 [ypd01018](https://github.com/ypd01018)|[kkole3897](https://github.com/kkole3897)|[ByeongjaeJeon](https://github.com/ByeongjaeJeon)|[eunchae-jeon](https://github.com/eunchae-jeon)
 
+## 계획
+
+- [주간 계획](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
+- [개인 목표](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EA%B0%9C%EC%9D%B8-%EB%AA%A9%ED%91%9C)
+
 ## Rules
 
 - [국룰](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EA%B5%AD%EB%A3%B0) 🇰🇷 
@@ -17,11 +22,6 @@ J003|J054|J179|J182
 - [API 명세](https://github.com/boostcamp-2020/IssueTracker-23/wiki/API-%EB%AA%85%EC%84%B8)
 - [요구사항 분석](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)
 - [Database](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Database)
-
-## 계획
-
-- [주간 계획](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
-- [개인 목표](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EA%B0%9C%EC%9D%B8-%EB%AA%A9%ED%91%9C)
 
 ## 회의록
 
