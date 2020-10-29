@@ -1,5 +1,10 @@
 ## API 명세
+### 목록
 - [user](#user-)
+  - CREATE
+  - READ
+  - UPDATE
+  - DELETE
 - [issue](#issues)
 - [label](#label-label)
 - [milestones](#milestones-curling_stone)
