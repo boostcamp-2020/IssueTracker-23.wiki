@@ -1,7 +1,7 @@
 ## API 명세
 ### 목록
 - [user](#user-)
-  - Login (OAUTH)
+  - Login (OAuth)
 - [issue](#issues)
   - CREATE
   - READ (Issue list)
