@@ -1,5 +1,9 @@
 ## API 명세
-[user](#user)
+[user](#user-)
+[issue](#issue)
+[labe](#label-label)
+[milestone](#milestone-curling_stone)
+[comment](#comment-left_speech_bubble)
 ### user 👫
 <!-- - 회원가입
     - method : POST
