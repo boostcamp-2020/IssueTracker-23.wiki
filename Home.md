@@ -2,7 +2,7 @@
 
 ## 참여자
 J003|J054|J179|J182
-:-:|:-:|---|---
+:-:|:-:|:-:|:-:
 강동훈|김진관|전병재|전은채
 [ypd01018](https://github.com/ypd01018)|[kkole3897](https://github.com/kkole3897)|[ByeongjaeJeon](https://github.com/ByeongjaeJeon)|[eunchae-jeon](https://github.com/eunchae-jeon)
 
