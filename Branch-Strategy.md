@@ -7,6 +7,7 @@
     - 이외의 브랜치는 용도가 조금 모호해서
 
 # Process
+![image](https://user-images.githubusercontent.com/50394490/97585931-038f9200-1a3d-11eb-873c-a6645f880f23.png)
 - boostcamp-2020/IssueTracker-23 레포(upstream)를 각자 fork해서 사용한다. 
 - fork한 레포(origin)를 본인 로컬에 clone한다. 
 - 개발은 develop 브랜치에서 생성한 feature 브랜치에서 진행한다.
