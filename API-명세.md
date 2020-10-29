@@ -165,7 +165,7 @@
         }
         ```
 
-- UPDATE
+- UPDATE (issue 수정)
     - method : PUT
     - url : /api/{repositoryId}/issues
     - request
@@ -178,6 +178,28 @@
             assignees:[],
             labels:[],
             milestoneId
+        }
+        ```
+    - response
+        ```
+        {
+            "code": 200,
+            "message": "Success",
+            "data": {
+                "id" : id
+            }
+        }
+        ```
+
+- UPDATE (open,close)
+    - method : PATCH
+    - url : /api/{repositoryId}/issues
+    - request
+        - body
+        ```
+        {
+            id,
+            open
         }
         ```
     - response
