@@ -1,5 +1,5 @@
 ## API 명세
-### user :man_and_woman_holding_hands: 
+### user 👫
 <!-- - 회원가입
     - method : POST
     - url : /api/user/register
@@ -30,7 +30,7 @@
     }
     ```
 
-### issues🗨 :exclamation: 
+### issues🗨
 - CREATE
     - method : POST
     - url : /api/{repositoryId}/issues
