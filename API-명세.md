@@ -42,7 +42,7 @@
             "code" : 200,
             "message" : "Success",
             "data" : {
-                //
+                
             }        
         
         }
@@ -65,7 +65,7 @@
         }
         ```
     - response
-        ```
+        ```JSON
         {
             "code" : 200,
             "message" : "Success",
