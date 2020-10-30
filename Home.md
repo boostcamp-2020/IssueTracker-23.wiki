@@ -27,6 +27,7 @@ J003|J054|J179|J182
 
 ## 기술 공유
 - [Git Flow](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Git-Flow)
+- [OAuth](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-OAuth)
 
 ## 프로젝트 기간 시간표
 ![image](https://user-images.githubusercontent.com/50394490/97380107-af37c580-1909-11eb-81e7-a215814abec0.png)
