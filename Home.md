@@ -25,6 +25,7 @@ J003|J054|J179|J182
 * [회의](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%ED%9A%8C%EC%9D%98)
 * [데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 * [피어세션](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
+* [회고](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%ED%9A%8C%EA%B3%A0)
 
 ## 기술 공유
 - [Git Flow](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Git-Flow)
