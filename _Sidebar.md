@@ -23,3 +23,4 @@
 ### 기술 공유
 
 - [Git Flow](https://github.com/boostcamp-2020/IssueTracker-23/wiki/Git-Flow)
+- [OAuth](https://github.com/boostcamp-2020/IssueTracker-23/wiki/%5B%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%5D-OAuth)
