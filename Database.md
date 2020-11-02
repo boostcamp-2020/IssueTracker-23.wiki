@@ -146,7 +146,7 @@ User별로 여러 Repository를 갖고 있고, 해당 Repository별로 다른 Is
     
 | Column       | Data type |NOT NULL| 비고      |
 | ------------ | :------:  |:------:| :------: |
-| user_id 	   | INTEGER   |    O   |	PK,FK  |
+| user_id 	   | STRING   |    O   |	PK,FK  |
 | issue_id	   | INTEGER   |    O   |	PK,FK  |
 
 
