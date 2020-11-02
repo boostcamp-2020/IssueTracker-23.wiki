@@ -92,7 +92,7 @@ User별로 여러 Repository를 갖고 있고, 해당 Repository별로 다른 Is
 | update_at    | DATETIME  |	X	|          |
 | close_at     | DATETIME  |	X   |          |
 | issue_number | INTEGER   |	O	| 1 이상    |
-| author       | STRING    |	O   | FK       |
+| author       | STRING    |	X   | FK       |
 | milestone_id | INTEGER   |	X	| FK       |
 | repository_id| INTEGER   |	O	| FK       |
 
