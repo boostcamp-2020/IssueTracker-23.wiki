@@ -348,7 +348,7 @@
                     "title" : title,
                     "description" : description,
                     "due_date" : due_date,
-                    "number_of_opened_issues": 3,
+                    "number_of_total_issues": 3,
                     "number_of_closed_issues": 0,
                 },
                 ...
