@@ -51,7 +51,7 @@
 ### issues🗨
 - CREATE
     - method : POST
-    - url : /api/{repositoryId}/issues
+    - url : /api/issues/{repositoryId}
     - request
         - body
         ```
@@ -76,7 +76,7 @@
         ```
 - READ
     - method : GET
-    - url : /api/{repositoryId}/issues
+    - url : /api/issues/{repositoryId}
     - request 
     - response
         ```
@@ -123,7 +123,7 @@
         ```
 - READ (상세)
     - method : GET
-    - url : /api/{repositoryId}/issues/{issueId}
+    - url : /api/issues/{repositoryId}/{issueId}
     - request 
     - response
         ```
@@ -185,7 +185,7 @@
 
 - UPDATE (issue 수정)
     - method : PUT
-    - url : /api/{repositoryId}/issues
+    - url : /api/issues/{repositoryId}
     - request
         - body
         ```
@@ -211,7 +211,7 @@
 
 - UPDATE (open,close)
     - method : PATCH
-    - url : /api/{repositoryId}/issues
+    - url : /api/issues/{repositoryId}
     - request
         - body
         ```
@@ -234,7 +234,7 @@
 ### label :label: 
 - CREATE
     - method : POST
-    - url : /api/{repositoryId}/labels
+    - url : /api/labels/{repositoryId}
     - request
         - body
         ```
@@ -256,7 +256,7 @@
         ```
 - READ
     - method : GET
-    - url : /api/{repositoryId}/labels
+    - url : /api/labels/{repositoryId}
     - request
     - response
         ```
@@ -276,7 +276,7 @@
         ```        
 - UPDATE
     - method : PUT
-    - url : /api/{repositoryId}/labels
+    - url : /api/labels/{repositoryId}
     - request
         - body
         ```
@@ -299,7 +299,7 @@
         ```
 - DELETE
     - method : DELETE
-    - url : /api/{repositoryId}/labels/{labelId}
+    - url : /api/labels/{repositoryId}/{labelId}
     - request
     - response
         ```
@@ -312,7 +312,7 @@
 ### milestones :curling_stone: 
 - CREATE
     - method : POST
-    - url : /api/{repositoryId}/milestones
+    - url : /api/milestones/{repositoryId}
     - request
         - body
             ```
@@ -336,7 +336,7 @@
 
 - READ
     - method : GET
-    - url : /api/{repositoryId}/milestones
+    - url : /api/milestones/{repositoryId}
     - request
     - response
         ```
@@ -357,7 +357,7 @@
         ```
 - UPDATE
     - method : PUT
-    - url : /api/{repositoryId}/milestones
+    - url : /api/milestones/{repositoryId}
     - request
         ```
        {
@@ -379,7 +379,7 @@
         ```
 - DELETE
     - method : DELETE
-    - url : /api/{repositoryId}/milestones/{milestoneId}
+    - url : /api/milestones/{repositoryId}/{milestoneId}
     - request
     - response
         ```
@@ -392,7 +392,7 @@
 ### comment :left_speech_bubble: 
 - CREATE
     - method : POST
-    - url : /api/{issueId}/comments
+    - url : /api/comments/{issueId}
     - request
         - body
         ```
@@ -413,7 +413,7 @@
 
 - UPDATE
     - method : PUT
-    - url : /api/{issueId}/comments
+    - url : /api/comments/{issueId}
     - request
         - body
         ```
@@ -433,7 +433,7 @@
         ```
 - DELETE
     - method : DELETE
-    - url : /api/{issueId}/comments/{commentId}
+    - url : /api/comments/{issueId}/{commentId}
     - request
     - response
 		```
