@@ -56,12 +56,12 @@
         - body
         ```
         {
-            title,
-            description,
-            author,
-            assignees:[],
-            labels:[],
-            milestoneId
+            title,        // required: STRING
+            description,  // optional: STRING
+            author,       // required: STRING
+            assignees:[], // required: INTEGER ARRAY, 없으면 empty ARRAY
+            labels:[],    // required: INTEGER ARRAY, 없으면 empty ARRAY
+            milestoneId   // optional: INTEGER
         }
         ```
     - response
@@ -190,13 +190,13 @@
         - body
         ```
         {
-            id,
-            title,
-            description,
-            assignees:[],
-            labels:[],
-            milestoneId,
-            closedAt
+            id,             // required: INTEGER
+            title,          // required: STRING
+            description,    // optional: STRING
+            assignees:[],   // optional: INTEGER ARRAY, 없으면 empty ARRAY
+            labels:[],      // optional: INTEGER ARRAY, 없으면 empty ARRAY
+            milestoneId,    // optional: INTEGER
+            closedAt        // required: STRING (open: '', close: 'DATETIME 형식')
         }
         ```
     - response
