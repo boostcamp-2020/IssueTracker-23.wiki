@@ -67,7 +67,7 @@
     - response
         ```
         {
-            "code" : 200,
+            "code" : 201,
             "message" : "Success",
             "data" : {
                 "id" : id
@@ -247,7 +247,7 @@
     - response
         ```
         {
-            "code" : 200,
+            "code" : 201,
             "message" : "Success",
             "data" : {
                 "id" : id
