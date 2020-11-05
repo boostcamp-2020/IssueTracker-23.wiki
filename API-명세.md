@@ -123,7 +123,7 @@
         ```
 - READ (상세)
     - method : GET
-    - url : /api/issues/{repositoryId}/{issueId}
+    - url : /api/issues/{repositoryId}/{issueNumber}
     - request 
     - response
         ```
