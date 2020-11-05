@@ -58,10 +58,10 @@
         {
             title,
             description,
+            author,
             assignees:[],
             labels:[],
-            milestoneId,
-            author
+            milestoneId
         }
         ```
     - response
@@ -195,29 +195,8 @@
             description,
             assignees:[],
             labels:[],
-            milestoneId
-        }
-        ```
-    - response
-        ```
-        {
-            "code": 200,
-            "message": "Success",
-            "data": {
-                "id" : id
-            }
-        }
-        ```
-
-- UPDATE (open,close)
-    - method : PATCH
-    - url : /api/issues/{repositoryId}
-    - request
-        - body
-        ```
-        {
-            id,
-            open
+            milestoneId,
+            closedAt
         }
         ```
     - response
