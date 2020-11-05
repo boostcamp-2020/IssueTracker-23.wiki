@@ -185,7 +185,7 @@
 
 - UPDATE (issue 수정)
     - method : PUT
-    - url : /api/issues/{repositoryId}
+    - url : /api/issues
     - request
         - body
         ```
