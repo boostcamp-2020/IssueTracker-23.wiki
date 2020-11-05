@@ -413,7 +413,7 @@
 
 - UPDATE
     - method : PUT
-    - url : /api/comments/{issueId}
+    - url : /api/comments
     - request
         - body
         ```
@@ -433,7 +433,7 @@
         ```
 - DELETE
     - method : DELETE
-    - url : /api/comments/{issueId}/{commentId}
+    - url : /api/comments/{commentId}
     - request
     - response
 		```
